@@ -1,3 +1,5 @@
+> Imported copy of [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) by resemble-ai, kept for reference.
+
 ![Chatterbox Multilingual Image](./Chatterbox-Multilingual.png)
 
 
